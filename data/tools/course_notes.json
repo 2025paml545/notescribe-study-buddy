@@ -1,0 +1,58 @@
+[
+  {
+    "id": "GD-01",
+    "title": "Gradient descent",
+    "text": "Gradient descent is an iterative method that reduces a loss function by moving the parameters in the direction opposite to the gradient.",
+    "q": "Which direction does gradient descent move the parameters?",
+    "a": "Opposite to the gradient."
+  },
+  {
+    "id": "GD-02",
+    "title": "Gradient descent update rule",
+    "text": "The update rule is w = w - alpha * dL/dw and b = b - alpha * dL/db, where alpha is the learning rate.",
+    "q": "What is the gradient descent update rule for w?",
+    "a": "w = w - alpha * dL/dw"
+  },
+  {
+    "id": "GD-03",
+    "title": "Learning rate",
+    "text": "The learning rate alpha controls the step size. If it is too small, learning is slow. If it is too large, the loss may oscillate or diverge.",
+    "q": "What can happen if the learning rate is too large?",
+    "a": "The loss may oscillate or diverge."
+  },
+  {
+    "id": "GD-04",
+    "title": "Mean squared error loss",
+    "text": "For linear regression y_hat = w*x + b, the mean squared error loss is L = (1/n) * sum((y - y_hat)^2).",
+    "q": "What is the mean squared error loss?",
+    "a": "L = (1/n) * sum((y - y_hat)^2)"
+  },
+  {
+    "id": "GD-05",
+    "title": "MSE gradients derivation",
+    "text": "By the chain rule, dL/dw = -(2/n) * sum(x*(y - y_hat)) and dL/db = -(2/n) * sum(y - y_hat). The minus sign comes from differentiating -y_hat.",
+    "q": "Why is there a minus sign in dL/dw for MSE?",
+    "a": "It comes from differentiating -y_hat with the chain rule."
+  },
+  {
+    "id": "GD-06",
+    "title": "Batch gradient descent",
+    "text": "Batch gradient descent uses the full training set to compute each update. Updates are stable but slow on large data.",
+    "q": "How much data does batch gradient descent use per update?",
+    "a": "The full training set."
+  },
+  {
+    "id": "GD-07",
+    "title": "Stochastic gradient descent SGD",
+    "text": "Stochastic gradient descent (SGD) uses one sample per update. Updates are fast but noisy.",
+    "q": "How many samples does SGD use per update?",
+    "a": "One sample."
+  },
+  {
+    "id": "GD-08",
+    "title": "Mini-batch gradient descent",
+    "text": "Mini-batch gradient descent uses a small group of samples per update and balances speed and stability.",
+    "q": "What does mini-batch gradient descent balance?",
+    "a": "Speed and stability."
+  }
+]

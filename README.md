@@ -69,4 +69,4 @@ The test sets are small. The report explains the confidence intervals, failure c
 
 ## AI assistance
 
-Claude (Anthropic) was used to write and debug the code and to draft the architecture diagram, the test scripts, the report and this README. The student made the notes and recordings, ran the notebook, tested the application and confirmed the review labels.
+Claude (Anthropic) was used to write and debug the code, the test scripts, the report and this README. The student made the notes and recordings, ran the notebook, tested the application and confirmed the review labels.
